@@ -14,7 +14,7 @@
 	</GlobalNamingResources>
 	<Service name="Catalina">
 		<Connector
-				port="8080" maxHttpHeaderSize="8192"
+				address="127.0.0.1" port="8080" maxHttpHeaderSize="8192"
 				maxThreads="150" minSpareThreads="25" maxSpareThreads="75"
 				enableLookups="false" redirectPort="8443" acceptCount="100"
 				connectionTimeout="20000" disableUploadTimeout="true" />
