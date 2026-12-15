@@ -8,7 +8,6 @@
       <sourceFolder url="file://$MODULE_DIR$/consolesrc" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/examplesrc" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/.settings" />
-      <excludeFolder url="file://$MODULE_DIR$/ant" />
       <excludeFolder url="file://$MODULE_DIR$/build" />
       <excludeFolder url="file://$MODULE_DIR$/ivy/artifacts" />
       <excludeFolder url="file://$MODULE_DIR$/nbproject" />
